@@ -1,0 +1,59 @@
+{
+  "vegetables": [
+    {
+      "id": 1,
+      "image": "/assets/aubergine.webp",
+      "name": "Aubergine",
+      "price": 4.04
+    },
+    {
+      "id": 2,
+      "image": "http://localhost:3000/assets/cabbage.webp",
+      "name": "Cabbage",
+      "price": 3.75
+    },
+    {
+      "id": 3,
+      "image": "http://localhost:3000/assets/capsicum.webp",
+      "name": "Bell Pepper",
+      "price": 3.54
+    },
+    {
+      "id": 4,
+      "image": "http://localhost:3000/assets/okra.webp",
+      "name": "Okra",
+      "price": 5.64
+    },
+    {
+      "id": 5,
+      "image": "http://localhost:3000/assets/onion.webp",
+      "name": "Onion",
+      "price": 8.16
+    },
+    {
+      "id": 6,
+      "image": "http://localhost:3000/assets/potato.webp",
+      "name": "Potato",
+      "price": 3.04
+    },
+    {
+      "id": 7,
+      "image": "http://localhost:3000/assets/spinach.webp",
+      "name": "Spinach",
+      "price": 8.09
+    },
+    {
+      "id": 8,
+      "image": "http://localhost:3000/assets/tomato.webp",
+      "name": "Tomato",
+      "price": 3.55
+    },
+    {
+      "name": "Zucchini",
+      "price": 4.66,
+      "image": "/assets/veggies.webp",
+      "id": 9
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

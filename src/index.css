@@ -1,0 +1,211 @@
+/* src/styles.css */
+
+/* ---------- Theme ---------- */
+
+:root {
+    --color-primary: #2e7d32;
+    --color-primary-dark: #1b5e20;
+    --color-primary-light: #e8f5e9;
+
+    --color-background: #f8faf3;
+    --color-surface: #ffffff;
+
+    --color-text: #263238;
+    --color-text-muted: #667085;
+
+    --color-border: #dde5dc;
+    --color-danger: #c62828;
+
+    --radius-card: 14px;
+    --radius-button: 8px;
+
+    --shadow-card: 0 4px 14px rgba(38, 50, 56, 0.08);
+    --shadow-hover: 0 8px 22px rgba(38, 50, 56, 0.13);
+}
+
+/* ---------- Base ---------- */
+
+body {
+    margin: 0;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+button {
+    cursor: pointer;
+    transition: background-color 0.2s ease,
+                transform 0.2s ease;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+/* ---------- Buttons ---------- */
+
+.btn-success {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.btn-success:hover {
+    background-color: var(--color-primary-dark);
+    border-color: var(--color-primary-dark);
+}
+
+.btn-danger {
+    background-color: var(--color-danger);
+    border-color: var(--color-danger);
+}
+
+/* ---------- Product Grid ---------- */
+
+.veggiesGrid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    margin: 24px 16px;
+}
+
+/* ---------- Vegetable Card ---------- */
+
+.veggieCard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+    padding: 12px;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+    text-align: center;
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.veggieCard:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-hover);
+}
+
+.veggieCard img {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+    margin-bottom: 16px;
+}
+
+.veggieName {
+    margin-bottom: 8px;
+    color: var(--color-text);
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.veggieCard p {
+    margin-bottom: 5px;
+}
+
+.veggieCard button {
+    margin: 3px;
+    border-radius: var(--radius-button);
+}
+
+/* ---------- Page Heading ---------- */
+
+.pageHeading {
+    margin-bottom: 8px;
+    font-size: clamp(1.7rem, 3vw, 2.4rem);
+    font-weight: 700;
+}
+
+.pageSubtitle {
+    color: var(--color-text-muted);
+}
+
+/* ---------- Search and Sorting ---------- */
+
+.shopToolbar {
+    display: flex;
+    gap: 16px;
+    margin: 24px 0;
+}
+
+.shopToolbar input,
+.shopToolbar select {
+    min-height: 44px;
+    padding: 10px 12px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-button);
+    background-color: var(--color-surface);
+}
+
+.shopToolbar input {
+    flex: 1;
+    min-width: 0;
+}
+
+/* ---------- Cart Table ---------- */
+
+.cartContainer {
+    padding: 24px;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+}
+
+.table-success {
+    --bs-table-bg: var(--color-primary-light);
+    --bs-table-color: var(--color-text);
+}
+
+/* ---------- Footer ---------- */
+
+.appFooter {
+    margin-top: 48px;
+    padding: 20px;
+    background-color: var(--color-surface);
+    border-top: 1px solid var(--color-border);
+    color: var(--color-text-muted);
+}
+
+/* ---------- Responsive Layout ---------- */
+
+@media (max-width: 992px) {
+    .veggiesGrid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 750px) {
+    .veggiesGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap:12px;
+    }
+
+    .shopToolbar {
+        flex-direction: column;
+    }
+
+    .cartContainer {
+        padding: 12px;
+    }
+}
+
+@media (max-width: 420px) {
+    .veggiesGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .veggieCard img {
+        height: 180px;
+    }
+}
